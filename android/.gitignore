@@ -1,0 +1,12 @@
+# Android build files
+/build
+/app/build
+/app/src/main/assets/capacitor.config.json
+
+# IDE files
+.idea
+.gradle
+*.iml
+
+# Local properties
+local.properties

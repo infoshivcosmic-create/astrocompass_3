@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Shiv Astro Vastu</string>
+    <string name="title_activity_main">Shiv Astro Vastu</string>
+    <string name="package_name">com.shiv.astro.vastu</string>
+    <string name="custom_url_scheme">com.shiv.astro.vastu</string>
+</resources>
